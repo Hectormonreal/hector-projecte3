@@ -1,0 +1,85 @@
+body{
+    margin-left:150px;
+    margin-right:150px;
+    background-color: #050c4d;
+    font-family:sans-serif;
+}
+.header1{
+    height: 50px;
+}
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(2, 2, 90);
+    color: white;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.main{
+    background-image: url('/img/foto-portatil.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 650px;
+    padding-left: 150px;
+    padding-right: 150px;
+    color: #07148b;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.main p{
+    font-size: 20px;
+}
+.main button{
+    background-color: white;
+    color: #07148b;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.header2{
+    gap: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.iconos{
+    align-items: end;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    background-color: white;
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background-color: rgb(2, 2, 90);
+    padding: 10px;
+    height: 100px;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.footer button{
+    background-color: white;
+    color: rgb(3, 5, 110);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
