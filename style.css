@@ -17,7 +17,7 @@ body{
     padding-right: 150px;
 }
 .main{
-    background-image: url('/img/foto-portatil.jpg');
+    background-image: url('img/foto-portatil.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     height: 650px;
